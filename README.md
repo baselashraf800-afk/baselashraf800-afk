@@ -7,7 +7,7 @@
 **منصة تعليمية ذكية متكاملة للطلبة والمعلمين — غزة، فلسطين 🇵🇸**
 
 [![Official Platform](https://img.shields.io/badge/Official_Platform-edutech--mindset.pages.dev-0284c7?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://edutech-mindset.pages.dev)
-[![Android App](https://img.shields.io/badge/Android_App-v3.1.0_Pro-10b981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/baselashraf800-afk/edutech-mindset-v2/releases/tag/v3.1.0)
+[![Android App](https://img.shields.io/badge/Android_App-v3.1.1_Pro-10b981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/baselashraf800-afk/edutech-mindset-v2/releases/tag/v3.1.1)
 
 </div>
 
@@ -18,7 +18,7 @@
 | المشروع | الوصف | الرابط |
 | :--- | :--- | :--- |
 | **EduTech Mindset Web** | المنصة التعليمية الذكية (PWA) — مناهج، أدوات ذكاء اصطناعي، مولّدات اختبارات وخطط دروس، والعمل دون إنترنت | [edutech-mindset.pages.dev](https://edutech-mindset.pages.dev) |
-| **EduTech Mindset Android** | التطبيق الرسمي الموحّد (`v3.1.0` • `com.edutechmindset.app`) — السبورة الذكية، مجلدي، قارئ الكتب، مدير الملفات، مشغّل الوسائط، والمساعد العائم | [تحميل v3.1.0](https://github.com/baselashraf800-afk/edutech-mindset-v2/releases/tag/v3.1.0) |
+| **EduTech Mindset Android** | التطبيق الرسمي الموحّد (`v3.1.1` • `com.edutechmindset.app`) — السبورة الذكية، مجلدي، قارئ الكتب، مدير الملفات، مشغّل الوسائط، والمساعد العائم | [تحميل v3.1.1](https://github.com/baselashraf800-afk/edutech-mindset-v2/releases/tag/v3.1.1) |
 
 ### 🛠️ التقنيات المستخدمة
 
