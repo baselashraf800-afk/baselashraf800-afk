@@ -6,8 +6,8 @@
 
 **منصة تعليمية ذكية متكاملة للطلبة والمعلمين — غزة، فلسطين 🇵🇸**
 
-[![الموقع الرسمي](https://img.shields.io/badge/المنصة_الرسمية-edutech--mindset.pages.dev-0284c7?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://edutech-mindset.pages.dev)
-[![تطبيق الأندرويد](https://img.shields.io/badge/تطبيق_الأندرويد-v3.1.0_Pro-10b981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/baselashraf800-afk/edutech-mindset-v2/releases)
+[![Official Platform](https://img.shields.io/badge/Official_Platform-edutech--mindset.pages.dev-0284c7?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://edutech-mindset.pages.dev)
+[![Android App](https://img.shields.io/badge/Android_App-v3.1.0_Pro-10b981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/baselashraf800-afk/edutech-mindset-v2/releases)
 
 </div>
 
